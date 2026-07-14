@@ -6,7 +6,7 @@ A simple and interactive Color Flipper built with HTML, CSS, and JavaScript. Use
 
 ##  Live Demo
 
-Coming soon (GitHub Pages)
+GitHub Pages: (https://zainabtechy.github.io/02-color-flipper/)
 
 ---
 
