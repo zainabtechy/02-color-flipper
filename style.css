@@ -1,0 +1,46 @@
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+}
+
+.backgroundColor {
+  padding: 3rem;
+  font-size: 2rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.color {
+  padding: 0.5rem;
+  border-radius: 1rem;
+  border: 1px solid;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.color:hover {
+  background-color: grey;
+}
+.copy {
+  padding: 0 1rem;
+  font-size: 1rem;
+  border-radius: 1rem;
+  border: 1px solid;
+  cursor: pointer;
+}
+.copy:hover{
+    background-color: grey;
+}
